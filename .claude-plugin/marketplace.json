@@ -1,0 +1,19 @@
+{
+  "name": "kamilbrzezinski",
+  "owner": {
+    "name": "Kamil Brzeziński",
+    "url": "https://skillweb.pl"
+  },
+  "metadata": {
+    "description": "Skille Kamila Brzezińskiego dla Claude Code, po polsku."
+  },
+  "plugins": [
+    {
+      "name": "zbuduj-strone",
+      "source": "./",
+      "description": "Od pomysłu do gotowej strony internetowej: wywiad, karty stylu, prototypy, kontrola AI-slopu. Po polsku.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

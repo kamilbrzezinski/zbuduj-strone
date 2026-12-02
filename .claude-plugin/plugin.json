@@ -1,0 +1,13 @@
+{
+  "name": "zbuduj-strone",
+  "version": "1.0.0",
+  "description": "Prowadzi krok po kroku od pomysłu do gotowej strony internetowej: wywiad w rundach z rekomendacjami, karty stylu, pierwsza wersja albo prototypy, kontrola AI-slopu. Po polsku.",
+  "author": {
+    "name": "Kamil Brzeziński",
+    "url": "https://skillweb.pl"
+  },
+  "homepage": "https://github.com/kamilbrzezinski/zbuduj-strone",
+  "repository": "https://github.com/kamilbrzezinski/zbuduj-strone",
+  "license": "MIT",
+  "keywords": ["strona", "landing", "website", "design", "polski"]
+}

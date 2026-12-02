@@ -23,11 +23,14 @@ Skrypt widzi tylko kod. Nie oceni, czy układ jest monotonny, a zdjęcie przypad
 
 ## Zrzuty
 
-Uruchom lokalny serwer (np. `npx serve .` albo `python3 -m http.server`) i zrób zrzuty w szerokości **390 px** (telefon) i **1440 px** (komputer): pierwszy ekran i cała strona. Narzędzie wybierz w tej kolejności:
+Uruchom lokalny serwer w katalogu strony (np. `python3 -m http.server 8123` albo `npx serve .`) i zrób zrzuty w szerokości **390 px** (telefon) i **1440 px** (komputer): pierwszy ekran i cała strona. Zawsze przez serwer, także przy podglądzie dla użytkownika: strona otwarta jako plik (`file://`) nie wczyta fontów oznaczonych `preload` i pokaże inne pismo, niż będzie na stronie. Narzędzie do zrzutów wybierz w tej kolejności:
 
 1. Narzędzie przeglądarki dostępne w sesji: wbudowana przeglądarka aplikacji, Claude in Chrome, Playwright MCP lub podobne.
 2. Playwright przez `npx`, po zgodzie użytkownika, bo pobiera przeglądarkę: `npx playwright install chromium`, potem np. `npx playwright screenshot --viewport-size=390,844 --full-page --wait-for-timeout=1500 <adres> telefon.png`.
-3. Prośba do użytkownika o zrzut ekranu z jego przeglądarki.
+3. Gdy `npx playwright` zawodzi (inna wersja przeglądarki, błąd uprawnień w `~/.npm`): sprawdź, czy przeglądarka Playwrighta jest już na dysku (`~/Library/Caches/ms-playwright` na macOS, `~/.cache/ms-playwright` na Linuksie). Jeśli tak, zainstaluj w katalogu tymczasowym sam `playwright-core` i uruchom krótki skrypt z `chromium.launch({ executablePath: <ścieżka do chrome-headless-shell> })`. Przy błędzie uprawnień w `~/.npm` ustaw `npm_config_cache` na katalog tymczasowy.
+4. Prośba do użytkownika o zrzut ekranu z jego przeglądarki.
+
+Sandbox agenta (np. w Claude Code) bywa przyczyną błędów, które wyglądają jak usterki narzędzi: blokuje zapis poza bieżącym folderem, uruchamianie przeglądarki („Permission denied”, „bootstrap_check_in”) i otwieranie plików poleceniem `open`. Gdy strona powstaje poza bieżącym folderem albo przeglądarka nie startuje, powiedz to użytkownikowi prostymi słowami i zaproponuj uruchomienie danego kroku poza sandboksem albo polecenie do wklejenia u siebie.
 
 Zrzut jest dowodem tylko wtedy, gdy pokazuje to, co twierdzi: przed zrzutem wyłącz lub przeczekaj animacje wejścia (element ukryty przez animację wygląda jak brakujący), rób zrzuty całej strony od góry i otwórz każdy plik, żeby sprawdzić, czy nie jest pusty albo niedoładowany.
 

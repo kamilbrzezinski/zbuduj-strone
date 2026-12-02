@@ -60,7 +60,7 @@ Strona, której nie da się otworzyć (logowanie, blokada botów), to pytanie do
 Jedna strona HTML (`podglad/karty-stylu.html`) z trzema kierunkami, każdy w pełnej szerokości, jeden pod drugim, z wyraźnym oddzieleniem. Każda karta pokazuje kierunek na **prawdziwej treści użytkownika**:
 
 - nazwa kierunku i jedno zdanie, skąd się wziął (ze świata tematu);
-- szkic pierwszego ekranu w małej skali: nagłówek strony, podtytuł, główny przycisk z prawdziwym tekstem, miejsce na obraz z opisem, co tam będzie;
+- szkic pierwszego ekranu w małej skali: nagłówek strony, podtytuł, główny przycisk z prawdziwym tekstem, miejsce na obraz z opisem, co tam będzie. Szkic bez obramowania i bez tła innego niż tło kierunku: ramka wokół szkicu wygląda jak cecha projektu i użytkownik ocenia ją razem z kierunkiem. Jeśli szkic musi się odróżniać od reszty karty, dopisz nad nim „Szkic pierwszego ekranu”;
 - para pism w akcji: nagłówek, akapit tekstu, drobny tekst, próbka „Zażółć gęślą jaźń”;
 - paleta: 4–6 kolorów z nazwami i rolami (tło, tekst, akcent…);
 - przycisk w stanie zwykłym i po najechaniu, link w tekście;
